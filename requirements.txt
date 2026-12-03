@@ -1,0 +1,28 @@
+# LangChain and LangGraph
+langchain==1.4.7
+langchain-core==1.8.4
+langgraph==1.2.24
+langgraph-checkpoint-postgres==3.2.1
+
+# Gemini
+google-genai==2.34.0
+langchain-google-genai==4.4.3
+
+# PostgreSQL and Vector Database
+psycopg[binary]==3.3.9
+pgvector==0.5.1
+
+# AI Agents and Tools
+langchain-tavily==0.2.18
+
+# Frontend
+streamlit==1.67.0
+
+# Data Validation
+pydantic==2.14.2
+
+# Environment Variables
+python-dotenv==1.2.4
+
+# Monitoring and Tracing
+langsmith==0.14.17

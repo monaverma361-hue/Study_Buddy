@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: study_buddy_postgres
+    environment:
+      POSTGRES_USER: study_user
+      POSTGRES_PASSWORD: study_password
+      POSTGRES_DB: study_buddy_db
+    ports:
+      - "5443:5432"
+    volumes:
+      - study_buddy_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  study_buddy_data:

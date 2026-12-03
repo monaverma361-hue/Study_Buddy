@@ -1,0 +1,70 @@
+Environment variables and secrets
+
+.env
+.env.*
+!.env.example
+
+Python
+
+pycache/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+Virtual environments
+
+venv/
+.venv/
+env/
+LandGraph/
+
+Jupyter
+
+.ipynb_checkpoints/
+
+IDE
+
+.vscode/
+.idea/
+
+macOS
+
+.DS_Store
+
+Logs
+
+*.log
+
+Streamlit
+
+.streamlit/secrets.toml
+
+Python testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+Temporary files
+
+*.tmp
+*.bak
+
+Database files
+
+*.sqlite
+*.db
+
+Model files
+
+*.joblib
+*.pkl
+*.pt
+*.pth
+
+LangGraph local files
+
+.langgraph_api/
