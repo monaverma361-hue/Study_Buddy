@@ -57,7 +57,7 @@ Database files
 
 *.sqlite
 *.db
-
+*.yml
 Model files
 
 *.joblib
