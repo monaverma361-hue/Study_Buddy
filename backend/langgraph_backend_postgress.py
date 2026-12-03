@@ -596,20 +596,5 @@ builder.add_edge("memory_saving", END)
 # Compile with checkpointer
 graph = builder.compile(checkpointer=checkpointer)
 
-# print(graph)
-
-# config = {
-#     "configurable": {
-#         "thread_id": "student_002"
-#     }
-# }
-
-
-
-# # print(response["final_response"])
-# response = graph.invoke(
-#     {"messages": [HumanMessage(content="what is my name")]},
-#     config=config
-# )
 
 
