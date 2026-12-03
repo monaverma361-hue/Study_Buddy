@@ -111,7 +111,7 @@ LangSmith integration for tracing and debugging agent workflows.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/monaverma361-hue/Study_Buddy
 cd study-buddy
 ```
 
